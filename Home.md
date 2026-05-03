@@ -1,31 +1,43 @@
-MiddleEarthCreation — Wiki (plain text export)
+MiddleEarthCreation — Player Wiki
 
-Use these .txt files as source when building a GitHub Wiki or site. Filenames match topics.
+Welcome. This wiki explains how the world works in plain language—not code. Use it alongside what you discover in-game.
 
-Index
------
-Home.txt              — This file
-Races.txt             — Heritage GUI, every race, YAML keys, code-driven rules
-Combat.txt            — Evil mob flavor, prey scoring, bleed, mithril vs blades/maces
-Dark-Gear.txt         — Dark netherite set, recipes, freeze aura, corruption combat
-Crafting-Items.txt    — Rings, life token, mithril, warg hide, monorails, themed sword perks & drinks
-Corruption-Rings.txt  — Corruption, rings, Arkenstone, Silmarils, evil block
-Wizardry.txt          — Paths, spells, mana, Magnetic Slam channel arc (Spider Leap = Jump Boost, not climbing)
-Medicine.txt          — Poultice, Kingsfoil, Elven remedy
-Mobs-Evil.txt         — Orc patrols, wargs, spiders, trolls, siege hooks
-Loot.txt              — Table injection, custom drops overview
-Paths-Progression.txt — Path training, passives (high level)
-Blacksmithing.txt     — Blaze rod ritual, mithril ritual, chilling
-Mounts-Travel.txt     — Horse/camel config, Maia combat window
-Commands.txt          — /race, /lotr, /team, etc.
-Teams-Social.txt      — Teams, nametags, social control
+How to read this wiki
+---------------------
+Most pages assume you have picked a heritage (/race). If something needs a permission you don’t have, ask server staff—they may run commands for you.
 
-Wall climbing was removed from the plugin; there is no climb stat in config anymore.
+Quick start (new players)
+-------------------------
+1. Open Races — choose your lineage; it affects health, movement, perks, and what gear fits your story.
+2. Open Commands — see /race, /lotr hints, teams, nametags.
+3. Open Combat — how damage, bleed, armor, patrols “pick” targets, themed swords.
+4. Open Crafting–Items — how to brew, craft swords, rails, siege toys.
+5. Open Medicine — what to eat when you're bleeding.
 
-Vanilla Netherite armor no longer receives the old anti-evil / curse combat bonuses; those bonuses live on the custom Dark set (see Dark-Gear.txt).
+Wiki map (recommended reading order)
+-----------------------------------
+1. Races         — Your lineage: perks, limits, Orc blood, Maia, Ent rules
+2. Commands       — Chat commands you'll actually type
+3. Combat          — Fighting, bleed, armor “prey”, mithril & maces, Dark gear link
+4. Mobs-Evil       — Orc patrols, wargs, spiders, trolls—what wanders the map
+5. Medicine      — Poultices and tonics for wounds
+6. Crafting-Items — Swords with perks, mana drinks, siege harness, carts
+7. Blacksmithing  — Rituals for blaze rods & mithril flakes
+8. Wizardry       — Staves, mana, channel spells (e.g. Magnetic Slam)
+9. Paths-Progression — Training from fighting evil; ranger/berserker/wizard arcs
+10. Dark-Gear     — Shadow-forged armor & weapons & freeze aura
+11. Corruption-Rings — Rings, corruption, relic stress
+12. Loot           — Rare finds in chests & drops (overview)
+13. Mounts-Travel  — Horses & camels, Maia rider flair
+14. Teams-Social   — Parties, nametags, social rules
 
-Wiki export notes — keep synced with listeners:
-- Patrol mob attributes are toned vs vanilla baseline (EvilVariantMobListener); EvilMobListener does not blanket-buff Strength/Speed.
-- Cultural swords expose attribute perks + Elven orc sensing (Crafting-Items.txt, Combat.txt).
-- Colossus Hammer was retired from gameplay; use maces vs mithril wearers.
+Important things the server changed vs vanilla Minecraft
+---------------------------------------------------------
+• There is no wall-climbing wizard spell anymore—Spider Leap means **big jumps**, not crawling up cliffs.
+• **Plain Netherite armor** does *not* get the old shadow/curse bonuses from this plugin. Those bonuses belong to the crafted **Dark** set (Dark-Gear.txt).
+• **Elven-themed swords** can glow when **orc patrol zombies** are near; themed blades have real stat perks (Crafting–Items.txt).
+• A removed super-hammer isn’t something you grind for anymore—fighting someone in **mithril**, use **Maces** to punch through their defenses (Combat.txt).
 
+If you paste these .txt pages into Discord or a website
+--------------------------------------------------------
+You can reorder sections freely; headings are plain text so they copy-paste cleanly.
